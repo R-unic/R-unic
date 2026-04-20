@@ -2,7 +2,7 @@
 I'm Runic, a self-taught American full-stack developer.<br/>
 I created the [Heir language](https://github.com/heir-lang/heir), [roblox-cs](https://roblox-cs.com), and I also own [Cataclysmic Studios](https://github.com/cataclysmic-studios).
 <br/><br/>
-[roblox-ts](https://roblox-ts.com) is better than Luau in every single way.
+[roblox-ts](https://roblox-ts.com) is better than Luau in every way.
 <br/>
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=r-unic&label=Profile%20views&color=0e75b6&style=flat" alt="r-unic" />
@@ -26,18 +26,18 @@ I created the [Heir language](https://github.com/heir-lang/heir), [roblox-cs](ht
 
 ### My Favorite Repos
 <p align="left">
-  <a href="https://github.com/R-unic/runit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=R-unic&repo=runit&theme=dark" />
+  <a href="https://github.com/R-unic/serio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=R-unic&repo=serio&theme=dark" />
   </a>
-  <a href="https://github.com/R-unic/mechanism">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=R-unic&repo=mechanism&theme=dark" />
+  <a href="https://github.com/R-unic/tether">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=R-unic&repo=tether&theme=dark" />
   </a>
 </p>
 <p align="left">
-  <a href="https://github.com/heir-lang/heir">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=heir-lang&repo=heir&theme=dark" />
+  <a href="https://github.com/R-unic/runit">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=R-unic&repo=runit&theme=dark" />
   </a>
-  <a href="https://github.com/R-unic/roblox-cs">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=R-unic&repo=roblox-cs&theme=dark" />
+  <a href="https://github.com/roblox-csharp/roblox-cs">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=roblox-csharp&repo=roblox-cs&theme=dark" />
   </a>
 </p>
