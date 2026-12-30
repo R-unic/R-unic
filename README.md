@@ -1,6 +1,6 @@
 ## Hey! 👋
 I'm Runic, a self-taught American full-stack developer.<br/>
-I created the [Heir language](https://github.com/heir-lang/heir), [roblox-cs](https://roblox-cs.com), and I also own [Cataclysmic Studios](https://github.com/cataclysmic-studios).
+I created the [Loom language](https://github.com/rbx-loom/loom), [roblox-cs](https://roblox-cs.com), and I also own [Cataclysmic Studios](https://github.com/cataclysmic-studios).
 <br/><br/>
 [roblox-ts](https://roblox-ts.com) is better than Luau in every way.
 <br/>
